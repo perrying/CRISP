@@ -5,7 +5,7 @@
 - **SoftCRISP** is its differentiable counterpart in PyTorch. It takes feature maps with any number of channels, and
   runs fused CUDA kernels on NVIDIA GPUs.
 
-An arXiv preprint is available at `https://arxiv.org/abs/2612.42204`.
+An arXiv preprint is available at [`https://arxiv.org/abs/2612.42204`](https://arxiv.org/abs/2612.42204).
 
 ## Installation
 
